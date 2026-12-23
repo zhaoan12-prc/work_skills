@@ -10,11 +10,14 @@ AMD_LLM_GATEWAY_KEY='<secret>' bash work_skills/claude-amd-direct-setup/scripts/
 
 # Codex CLI (Responses API gateway)
 AMD_LLM_GATEWAY_KEY='<secret>' bash work_skills/amd-codex-cli-setup/scripts/install.sh
+
+# Gemini via Antigravity CLI, agy (OpenAI-compatible Unified gateway)
+AMD_LLM_GATEWAY_KEY='<secret>' bash work_skills/amd-gemini-agy-setup/scripts/install.sh
 ```
 
-Codex can also reuse `~/.claude/amd-gateway.env` if Claude was installed first.
+Codex and Agy can also reuse `~/.claude/amd-gateway.env` if Claude was installed first.
 
-Restart existing Claude/Codex sessions after setup.
+Restart existing Claude/Codex/Agy sessions after setup.
 
 ## Hyperloom launch workflow
 
